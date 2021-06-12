@@ -6,3 +6,5 @@ https://www.nayuki.io/page/designing-better-file-organization-around-tags-not-hi
 
 Zotero's formats:
 https://github.com/aurimasv/zotero-import-export-formats
+
+https://en.wikipedia.org/wiki/Microformat
