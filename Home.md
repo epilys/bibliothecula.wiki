@@ -8,3 +8,5 @@ Zotero's formats:
 https://github.com/aurimasv/zotero-import-export-formats
 
 https://en.wikipedia.org/wiki/Microformat
+
+https://en.wikipedia.org/wiki/JSON-LD
