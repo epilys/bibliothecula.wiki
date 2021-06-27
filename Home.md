@@ -22,3 +22,9 @@ Hashes:
 Checksums:
 
 - https://www.sqlite.org/src/file?name=ext/misc/cksumvfs.c&ci=tip
+
+## Open design questions
+
+- Should Binary and Text metadata be the same table? Currently they are not, because I found it impossible to use with django.
+- Should Documents also be metadata? That way you can have tags on tags, files attached to tags, and so on.
+- How should the FUSE interface be?
